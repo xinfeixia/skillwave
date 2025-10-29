@@ -1,0 +1,20 @@
+{
+  "categories": [
+    {
+      "id": "data-science",
+      "title": "Data Science",
+      "description": "Analytics, machine learning, and decision science"
+    },
+    {
+      "id": "product-management",
+      "title": "Product Management",
+      "description": "Discovery, roadmap, delivery"
+    },
+    {
+      "id": "cybersecurity",
+      "title": "Cybersecurity",
+      "description": "Risk, compliance, and secure development"
+    }
+  ],
+  "courses": []
+}
